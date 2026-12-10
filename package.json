@@ -1,0 +1,12 @@
+{
+  "name": "annual-footprints",
+  "version": "1.0.0",
+  "private": true,
+  "description": "香港保險顧問年度保障足跡 — Mock 數據互動原型",
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "check": "node --check serve.mjs && node --check dist/app.js && node --check dist/stories.js && node --check dist/exports.js"
+  },
+  "engines": { "node": ">=18" }
+}
